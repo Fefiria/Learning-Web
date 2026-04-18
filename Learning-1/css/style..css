@@ -1,0 +1,33 @@
+.container{
+    width: 100%;
+    padding: 2%;
+}
+
+.card-container{
+    display: flex;
+    overflow: hidden;
+}
+
+.thing .img{
+    width: 100%;
+}
+@media screen and (max-width: 991px) {
+    .thing{
+        float: left;
+        width: 50%;
+    }
+}
+
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+    .thing{
+        float: left;
+        width: 33.33%;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .thing{
+        float: left;
+        width: 25%;
+    }
+}
